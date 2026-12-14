@@ -8,6 +8,6 @@ In TiviMate, add the URL under Settings → EPG → EPG sources, then enable it 
 
 This repository supplies programme information and channel logos only. It does not supply streams, subscription access or account logins.
 
-Check the guide generation time and coverage in [status.json](https://raw.githubusercontent.com/Reillybags/family-epg/guide/status.json). Automatic refresh activation is still being verified.
+Check the guide generation time and coverage in [status.json](https://raw.githubusercontent.com/Reillybags/family-epg/guide/status.json). Automatic guide updates are active. Check the generation time in status.json to confirm freshness.
 
 Numbered event feeds such as ESPN+ and Peacock require separate event matching and may not have listings.
