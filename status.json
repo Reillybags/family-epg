@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-12-26T18:17:28.222336+00:00",
+  "playlist_channels": 5935,
+  "covered_playlist_channels": 2027,
+  "independent_source_playlist_channels": 1724,
+  "provider_fallback_playlist_channels": 303,
+  "unique_schedules": 1612,
+  "xmltv_channel_definitions_including_aliases": 2985,
+  "programme_listings_including_aliases": 352639,
+  "counts": {
+    "matched-provider": 303,
+    "matched-external": 1724,
+    "unmatched": 1260,
+    "no-public-broadcast-schedule": 829,
+    "review-suggestions": 199,
+    "separate-investigation": 1531,
+    "matched-but-no-current-listings": 89
+  },
+  "guide_url": "https://raw.githubusercontent.com/Reillybags/family-epg/guide/guide.xml.gz",
+  "refresh_interval_hours": 6
+}
